@@ -210,7 +210,7 @@ cyber-threat-intel/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/cyber-threat-intel.git
+git clone https://github.com/vishnudixit-everis/cyber-threat-intel.git
 cd cyber-threat-intel
 
 # Copy environment files
